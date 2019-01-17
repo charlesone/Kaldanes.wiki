@@ -1,2 +1,4 @@
 Welcome to the Kaldanes wiki!
-![Merge Sort 1024-byte strings Comparison](https://github.com/charlesone/Kaldanes/blob/master/Merge%20Sort%20128%20byte%20strings.jpg)
+# SortBench Program Results
+![](https://github.com/charlesone/Kaldanes/blob/master/Quick%20Sort%208%20byte%20strings.jpg)
+![](https://github.com/charlesone/Kaldanes/blob/master/Merge%20Sort%208%20byte%20strings.jpg)
