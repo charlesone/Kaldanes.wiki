@@ -4,7 +4,7 @@ Pictures from the Technical White Paper to entice you to read it.
 
 To look at the Technical White Paper explaining all the gory details, it is better to download it (the github viewer cuts it short), first click here, then download the pdf:
 
-    [https://github.com/charlesone/Kaldanes/blob/master/Technical%20White%20Paper.pdf](Technical White Paper)
+[https://github.com/charlesone/Kaldanes/blob/master/Technical%20White%20Paper.pdf](Technical White Paper)
 
 # Database Demo Program Results
 
