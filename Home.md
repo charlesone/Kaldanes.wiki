@@ -2,9 +2,13 @@ Welcome to the Kaldanes wiki!
 
 Pictures from the Technical White Paper to entice you to read it.
 
-To look at the Technical White Paper explaining all the gory details, it is better to download it  (the github viewer cuts it short and the URLs and pdf links don't connect), first copy the URL below and execute it, then click the "download" button to get the pdf file:
+To look at the "Technical White Paper" explaining all the gory details, or a tutorial on "Distributed Resilience & High Availability" it is better to download them (the github viewer cuts them short and the URLs and pdf links don't connect), first click below, then click the "download" button to get the pdf file:
 
-[https://github.com/charlesone/Kaldanes/blob/master/Technical%20White%20Paper.pdf](Technical White Paper)
+[Technical White Paper](https://github.com/charlesone/Kaldanes/blob/master/Technical%20White%20Paper.pdf)
+
+or
+
+[Distributed Resilience & High Availability](https://github.com/charlesone/Kaldanes/blob/master/Tutorial%20-%20Distributed%20Resilience%20%26%20High%20Availability.pdf)
 
 # Database Demo Program Results
 
