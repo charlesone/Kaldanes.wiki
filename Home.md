@@ -1,6 +1,6 @@
 Welcome to the Kaldanes wiki!
 
-Pictures from the Technical White Paper to entice you to read it.
+Below are pictures from the Technical White Paper to entice you to read it.
 
 To look at the "Technical White Paper" explaining all the gory details, or a tutorial on "Distributed Resilience & High Availability" it is better to download them (the github viewer cuts them short and the URLs and pdf links don't connect), first click below, then click the "download" button to get the pdf file:
 
