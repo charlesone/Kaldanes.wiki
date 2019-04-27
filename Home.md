@@ -1,6 +1,6 @@
 Welcome to the Kaldanes wiki!
 
-Below are pictures from the Technical White Paper to entice you to read it.
+Below are pictures from the Technical White Paper and some posters to entice you to read it.
 
 To look at the "Technical White Paper" explaining all the gory details, or a tutorial on "Distributed Resilience & High Availability" it is better to download them (the github viewer cuts them short and the URLs and navigation links don't connect), first click below, then click the "download" button to get the pdf file:
 
@@ -60,3 +60,6 @@ The compiler version is "gcc version 4.8.5 20150623 (Red Hat 4.8.5-16) (GCC)"
 
 ![](https://github.com/charlesone/Kaldanes/blob/master/Quick%20Sort%20Array%20Overhead%20Costs%20For%201024-Byte%20Strings.jpg)
 
+![](https://github.com/charlesone/Kaldanes/blob/master/Database%20Day%20Workshop%20Poster%201%20(3ft%20%20%20x%202ft).pdf)
+
+![](https://github.com/charlesone/Kaldanes/blob/master/Database%20Day%20Workshop%20Poster%202%20(3ft%20%20%20x%202ft).pdf)
