@@ -60,6 +60,6 @@ The compiler version is "gcc version 4.8.5 20150623 (Red Hat 4.8.5-16) (GCC)"
 
 ![](https://github.com/charlesone/Kaldanes/blob/master/Quick%20Sort%20Array%20Overhead%20Costs%20For%201024-Byte%20Strings.jpg)
 
-![](https://github.com/charlesone/Kaldanes/blob/master/Database%20Day%20Workshop%20Poster%201%20(3ft%20%20%20x%202ft).pdf)
+[Database Day Workshop Poster 1 (3ft   x 2ft)](https://github.com/charlesone/Kaldanes/blob/master/Database%20Day%20Workshop%20Poster%201%20(3ft%20%20%20x%202ft).pdf)
 
-![](https://github.com/charlesone/Kaldanes/blob/master/Database%20Day%20Workshop%20Poster%202%20(3ft%20%20%20x%202ft).pdf)
+[Database Day Workshop Poster 2 (3ft   x 2ft)](https://github.com/charlesone/Kaldanes/blob/master/Database%20Day%20Workshop%20Poster%202%20(3ft%20%20%20x%202ft).pdf)
